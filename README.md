@@ -26,5 +26,9 @@
     <p>e. Click on the "Run" button to export the sentiment analysis results to a new Excel file.
 
 ### Output:
+<img width="1136" height="574" alt="image" src="https://github.com/user-attachments/assets/82575940-0230-4a79-aa20-baa110646df6" />
+<img width="747" height="984" alt="image" src="https://github.com/user-attachments/assets/9f0d5c60-552e-4cf0-be61-b29098c22a93" />
+
 
 ### Result:
+Thus, Sentimental Analysis for the given data using Rapidminer is done successfully.
